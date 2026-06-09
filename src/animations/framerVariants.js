@@ -104,8 +104,8 @@ export const hoverScale = {
 export const premiumHoverLift = {
   whileHover: {
     scale: 1.02,
-    y: -4,
-    boxShadow: '0 10px 30px rgba(34, 197, 94, 0.15)',
+    y: -2,
+    boxShadow: '0 10px 30px rgba(16, 185, 129, 0.15)',
     transition: { duration: 0.3, ease: 'easeOut' },
   },
   whileTap: { scale: 0.98, y: 0 },
@@ -114,7 +114,7 @@ export const premiumHoverLift = {
 // Smooth hover glow effect
 export const hoverGlow = {
   whileHover: {
-    boxShadow: '0 0 20px rgba(34, 197, 94, 0.4)',
+    boxShadow: '0 0 20px rgba(16, 185, 129, 0.4)',
     transition: { duration: 0.3 },
   },
 }
@@ -195,9 +195,9 @@ export const pulseVariant = {
 export const subtlePulse = {
   animate: {
     boxShadow: [
-      '0 0 10px rgba(34, 197, 94, 0.3)',
-      '0 0 20px rgba(34, 197, 94, 0.5)',
-      '0 0 10px rgba(34, 197, 94, 0.3)',
+      '0 0 10px rgba(16, 185, 129, 0.3)',
+      '0 0 20px rgba(16, 185, 129, 0.5)',
+      '0 0 10px rgba(16, 185, 129, 0.3)',
     ],
     transition: {
       duration: 2,
@@ -314,8 +314,8 @@ export const premiumCard = {
   initial: { opacity: 0, y: 20 },
   whileInView: { opacity: 1, y: 0 },
   whileHover: {
-    y: -8,
-    boxShadow: '0 20px 40px rgba(34, 197, 94, 0.1)',
+    y: -4,
+    boxShadow: '0 10px 30px rgba(16, 185, 129, 0.12)',
     transition: { duration: 0.3 },
   },
   viewport: { once: true, amount: 0.3 },

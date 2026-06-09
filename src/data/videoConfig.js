@@ -1,7 +1,7 @@
 // Video configuration for local placeholders
 // These segments use a reusable placeholder video file
 const PLACEHOLDER_URL = '/videos/placeholder.mp4'
-const PLACEHOLDER_THUMB = 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=675&fit=crop'
+const PLACEHOLDER_THUMB = '/images/placeholder.jpg'
 
 export const CLOUDINARY_CONFIG = {
   cloudName: 'devvn5ota',

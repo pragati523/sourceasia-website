@@ -8,16 +8,16 @@ export default {
     extend: {
       colors: {
         primary: {
-          50: '#f0fdf4',
-          100: '#dcfce7',
-          200: '#bbf7d0',
-          300: '#86efac',
-          400: '#4ade80',
-          500: '#22c55e',
-          600: '#16a34a',
-          700: '#15803d',
-          800: '#166534',
-          900: '#145231',
+          50: '#ecfdf5',
+          100: '#d1fae5',
+          200: '#a7f3d0',
+          300: '#6ee7b7',
+          400: '#34d399',
+          500: '#10b981',
+          600: '#059669',
+          700: '#047857',
+          800: '#065f46',
+          900: '#064e3b',
         },
         secondary: {
           50: '#f8fafc',
@@ -88,8 +88,8 @@ export default {
           '100%': { backgroundPosition: '1000px 0' },
         },
         glow: {
-          '0%, 100%': { boxShadow: '0 0 5px rgba(34, 197, 94, 0.3)' },
-          '50%': { boxShadow: '0 0 20px rgba(34, 197, 94, 0.5)' },
+          '0%, 100%': { boxShadow: '0 0 5px rgba(16, 185, 129, 0.3)' },
+          '50%': { boxShadow: '0 0 20px rgba(16, 185, 129, 0.5)' },
         },
         slideUp: {
           from: { transform: 'translateY(100px)', opacity: '0' },
@@ -114,10 +114,10 @@ export default {
         },
       },
       boxShadow: {
-        'glow-sm': '0 0 10px rgba(34, 197, 94, 0.2)',
-        'glow-md': '0 0 20px rgba(34, 197, 94, 0.3)',
-        'glow-lg': '0 0 40px rgba(34, 197, 94, 0.4)',
-        'glow-xl': '0 0 60px rgba(34, 197, 94, 0.5)',
+        'glow-sm': '0 0 10px rgba(16, 185, 129, 0.2)',
+        'glow-md': '0 0 20px rgba(16, 185, 129, 0.3)',
+        'glow-lg': '0 0 40px rgba(16, 185, 129, 0.4)',
+        'glow-xl': '0 0 60px rgba(16, 185, 129, 0.5)',
       },
       borderRadius: {
         '3xl': '1.875rem',
