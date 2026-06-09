@@ -38,16 +38,16 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f0fdf4;
+  background: #ecfdf5;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #22c55e;
+  background: #10b981;
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #16a34a;
+  background: #059669;
 }
 
 /* Smooth transitions */
@@ -57,13 +57,13 @@ a, button {
 
 /* Selection styles - Premium green */
 ::selection {
-  background-color: #22c55e;
+  background-color: #10b981;
   color: #fff;
 }
 
 /* Focus styles for accessibility - Green theme */
 *:focus-visible {
-  outline: 2px solid #22c55e;
+  outline: 2px solid #10b981;
   outline-offset: 2px;
 }
 
