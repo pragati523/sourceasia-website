@@ -54,13 +54,15 @@ export const Card = ({ children, className = '', hover = true, ...props }) => {
   )
 }
 
+import React from 'react'
+
 // Section container - Premium light theme variants
-export const Section = ({
+export const Section = React.forwardRef(({
   children,
   className = '',
   variant = 'default',
   ...props
-}) => {
+}, ref) => {
   const variants = {
     default: 'bg-white',
     light: 'bg-primary-50',
@@ -69,13 +71,14 @@ export const Section = ({
   }
 
   return (
-    <section className={`${variants[variant]} py-16 md:py-24 lg:py-32 ${className}`} {...props}>
+    <section ref={ref} className={`${variants[variant]} py-16 md:py-24 lg:py-32 ${className}`} {...props}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {children}
       </div>
     </section>
   )
-}
+})
+Section.displayName = 'Section'
 
 // Container
 export const Container = ({ children, className = '', ...props }) => {

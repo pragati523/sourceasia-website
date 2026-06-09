@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion'
 import { useLazyLoad, usePrefersReducedMotion } from '../hooks/index'
-import { useRef, useState } from 'react'
+import React, { useRef, useState } from 'react'
 
 // Optimized Cloudinary Video Component - Handles null URLs gracefully
-export const CloudinaryVideo = ({
+export const CloudinaryVideo = React.forwardRef(({
   segment,
   autoplay = true,
   muted = true,
@@ -13,8 +13,7 @@ export const CloudinaryVideo = ({
   poster,
   quality = 'auto',
   ...props
-}) => {
-  const videoRef = useRef(null)
+}, ref) => {
   const containerRef = useRef(null)
   const isLoaded = useLazyLoad(containerRef)
   const prefersReducedMotion = usePrefersReducedMotion()
@@ -51,7 +50,7 @@ export const CloudinaryVideo = ({
     >
       {isLoaded ? (
         <motion.video
-          ref={videoRef}
+          ref={ref}
           autoPlay={shouldAutoplay}
           muted={muted}
           loop={loop}
@@ -80,7 +79,8 @@ export const CloudinaryVideo = ({
       )}
     </div>
   )
-}
+})
+CloudinaryVideo.displayName = 'CloudinaryVideo'
 
 // Video with play button overlay
 export const VideoPlayer = ({
